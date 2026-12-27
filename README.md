@@ -4,6 +4,8 @@ Downloads an artist list with `deemix`, then moves each finished artist's
 folder wherever you actually want it: a NAS mount, a MusicBrainz Picard
 inbox, any other local folder.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 > Use this only for content you're legally allowed to download with your own
 > Deezer account. You're responsible for how you use it.
 
